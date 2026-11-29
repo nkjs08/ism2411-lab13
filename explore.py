@@ -1,0 +1,20 @@
+import pandas as pd
+
+# ex1
+df = pd.read_csv('data/retail_sales.csv')
+
+print(df.head())
+print(df.shape)
+print(df.columns.tolist())
+print(df.dtypes)
+
+#ex2
+south = df[df['region'] == 'South']
+
+print(len(south))
+print(south.head())
+
+#ex3
+top_five = df.sort_values('revenue', ascending=False).head(5)
+
+print(top_five)
