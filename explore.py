@@ -30,3 +30,15 @@ df['per_unit'] = df['revenue'] / df['quantity']
 
 print(df.head())
 print(df['per_unit'].mean())
+
+#ex6
+print(df['region'].unique())
+print(df['region'].value_counts())
+
+#ex7
+selected = df[['region', 'product', 'revenue']]
+
+print(selected.shape)
+
+#ex8
+df.to_csv('data/explored.csv', index=False)
